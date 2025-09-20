@@ -1,0 +1,32 @@
+[
+    {
+        "carDetails": "Peugeot 405 - White",
+        "name": "Ali",
+        "available": true,
+        "id": "D1",
+        "currentLocation": {
+            "x": 10,
+            "y": 10
+        }
+    },
+    {
+        "carDetails": "Pride - Black",
+        "name": "Reza",
+        "available": true,
+        "id": "D2",
+        "currentLocation": {
+            "x": 10,
+            "y": 8
+        }
+    },
+    {
+        "carDetails": "Tiba 2 - Red",
+        "name": "Maryam",
+        "available": true,
+        "id": "D3",
+        "currentLocation": {
+            "x": 0,
+            "y": 0
+        }
+    }
+]

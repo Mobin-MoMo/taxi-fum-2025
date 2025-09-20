@@ -1,0 +1,56 @@
+[
+    {
+        "password": "gholi",
+        "name": "mamad",
+        "id": "P1",
+        "tripHistory": [
+            {
+                "fare": 26.213203435596427,
+                "origin": {
+                    "x": 0,
+                    "y": 0
+                },
+                "destination": {
+                    "x": 10,
+                    "y": 10
+                },
+                "tripId": "T1753134936",
+                "driverName": "Ali",
+                "status": "COMPLETED"
+            },
+            {
+                "fare": 7.121320343559643,
+                "origin": {
+                    "x": 1,
+                    "y": 1
+                },
+                "destination": {
+                    "x": 0,
+                    "y": 0
+                },
+                "tripId": "T1753211313",
+                "driverName": "Maryam",
+                "status": "COMPLETED"
+            }
+        ]
+    },
+    {
+        "password": "m",
+        "name": "m",
+        "id": "P2",
+        "tripHistory": [{
+            "fare": 7.121320343559643,
+            "origin": {
+                "x": 1,
+                "y": 1
+            },
+            "destination": {
+                "x": 0,
+                "y": 0
+            },
+            "tripId": "T1753213222",
+            "driverName": "Maryam",
+            "status": "COMPLETED"
+        }]
+    }
+]
